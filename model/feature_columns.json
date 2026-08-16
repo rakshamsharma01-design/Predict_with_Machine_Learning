@@ -1,0 +1,15 @@
+[
+  "SeniorCitizen",
+  "tenure_robust",
+  "MonthlyCharges_robust",
+  "TotalCharges_robust",
+  "InternetService_ordinal",
+  "avg_monthly_spend",
+  "contract_length_months",
+  "num_addon_services",
+  "Contract_One year",
+  "Contract_Two year",
+  "PaymentMethod_Credit card (automatic)",
+  "PaymentMethod_Electronic check",
+  "PaymentMethod_Mailed check"
+]
